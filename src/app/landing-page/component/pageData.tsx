@@ -133,6 +133,7 @@ export const landingPageData = {
         originalPrice: "₹ 23400/night",
         startingPrice: "From ₹ 22,000/night",
         moreInfo: {
+          youtubeVideoId: "7iKlCp9pJjA",
           title: "Mediterranean Grace Meets Coastal Tranquility",
           roomInfo: [
             "4 Bedrooms ",
@@ -237,6 +238,7 @@ export const landingPageData = {
         originalPrice: "₹ 28600",
         startingPrice: "From ₹ 27,000/night",
         moreInfo: {
+          youtubeVideoId: "dgbinD1y7cM",
           title: "Unmatched Scale, Tropical Privacy, and Grand Elegance",
           roomInfo: [
             "5 Bedrooms",
@@ -335,6 +337,7 @@ export const landingPageData = {
         originalPrice: "₹ 28600/night",
         startingPrice: "From ₹ 27,000/night",
         moreInfo: {
+          youtubeVideoId: "E0kJIISKT8o",
           title: "Understated Luxury Wrapped in Coastal Calm",
           roomInfo: [
             "5 Bedrooms",

@@ -57,6 +57,7 @@ export const roomData = [
           originalPrice: "₹ 23400/night",
           startingPrice: "From ₹ 22,000/night",
           moreInfo: {
+            youtubeVideoId: "7iKlCp9pJjA",
             title: "Mediterranean Grace Meets Coastal Tranquility",
             roomInfo: [
               "4 Bedrooms ",
@@ -161,6 +162,7 @@ export const roomData = [
           originalPrice: "₹ 28600",
           startingPrice: "From ₹ 27,000/night",
           moreInfo: {
+            youtubeVideoId: "dgbinD1y7cM",
             title: "Unmatched Scale, Tropical Privacy, and Grand Elegance",
             roomInfo: [
               "5 Bedrooms",
@@ -259,6 +261,7 @@ export const roomData = [
           originalPrice: "₹ 28600/night",
           startingPrice: "From ₹ 27,000/night",
           moreInfo: {
+            youtubeVideoId: "E0kJIISKT8o",
             title: "Understated Luxury Wrapped in Coastal Calm",
             roomInfo: [
               "5 Bedrooms",
@@ -692,8 +695,8 @@ export const roomData = [
             { icon: <BathroomIcon />, label: "Bathroom" },
           ],
           moreInfo: {
+            youtubeVideoId: "OKTcwLO-3FE",
             description: [
-              "A thoughtfully designed 1,200 sq. ft. apartment that blends Mediterranean-inspired elegance with the vibrant, coastal soul of the Arabian sea. Located on the first floor with modern lift access, the space is crafted for seamless flow and total privacy.",
               "The apartment features two sunlit master suites (800 and 400 sq. ft.) with king-size beds and a flexible layout perfectly suited for families, friend groups, or couples seeking a tranquil base. Dedicated workstations and a fully equipped kitchen allow for a stay that combines functionality and complete independence, complemented by secluded attached balconies for quiet reflection.",
             ],
             listOfData: [
@@ -756,8 +759,8 @@ export const roomData = [
             { icon: <BathroomIcon />, label: "Bathroom" },
           ],
           moreInfo: {
+            youtubeVideoId: "OKTcwLO-3FE",
             description: [
-              "A thoughtfully designed 1,200 sq. ft. apartment that blends Mediterranean-inspired elegance with the vibrant, coastal soul of the Arabian sea. Located on the first floor with modern lift access, the space is crafted for seamless flow and total privacy.",
               "The apartment features two sunlit master suites (800 and 400 sq. ft.) with king-size beds and a flexible layout perfectly suited for families, friend groups, or couples seeking a tranquil base. Dedicated workstations and a fully equipped kitchen allow for a stay that combines functionality and complete independence, complemented by secluded attached balconies for quiet reflection.",
             ],
             listOfData: [
@@ -819,8 +822,8 @@ export const roomData = [
             { icon: <BathroomIcon />, label: "Bathroom" },
           ],
           moreInfo: {
+            youtubeVideoId: "yfV9BEpsg9w",
             description: [
-              "The apartment features two sunlit master suites with king-size beds, generous proportions, and a flexible layout suited for families, friend groups, or longer stays. A dedicated workstation and in-room essentials ensure a comfortable balance between rest and productivity.",
               "Suite De Emerald is a thoughtfully designed 800 sq. ft. apartment that blends Mediterranean-inspired aesthetics with a calm, coastal sensibility. Situated on the second floor with lift access, the space is crafted for effortless living, offering privacy, openness, and a seamless flow throughout.",
             ],
             listOfData: [
@@ -877,8 +880,8 @@ export const roomData = [
             { icon: <BathroomIcon />, label: "Bathroom" },
           ],
           moreInfo: {
+            youtubeVideoId: "oC0k5cj4hcM",
             description: [
-              "Suite De Platinum is a thoughtfully designed 400 sq. ft. studio retreat that blends Mediterranean-inspired aesthetics with a calm, coastal sensibility. Located on the second floor with lift access, the space is crafted for effortless living, offering privacy, openness, and a seamless flow throughout.",
               "The studio features a spacious master suite with a king-size bed, abundant natural light, and a flexible layout suited for couples, friends, or small families. A dedicated workstation and in-room essentials ensure it comfortably supports both relaxation and productivity.",
             ],
             listOfData: [
@@ -4550,6 +4553,7 @@ export const roomData = [
           originalPrice: "₹ 35,000/night",
           startingPrice: "From ₹ 27,000/night",
           moreInfo: {
+            youtubeVideoId: "ffDcwDbE4NE",
             title: "Grand Portuguese Walls, Soft Sunlit Calm",
             roomInfo: [
               "7,500 sq ft ",
@@ -4656,6 +4660,7 @@ export const roomData = [
           originalPrice: "₹ 48,000",
           startingPrice: "From ₹ 32,000/night",
           moreInfo: {
+            youtubeVideoId: "f28BvsvUg1A",
             title: "A Collector's Sanctuary of Stone and Sky",
             roomInfo: [
               "8,000 sq ft ",
@@ -4767,6 +4772,7 @@ export const roomData = [
           originalPrice: "₹ 80,000",
           startingPrice: "From ₹ 59,000/night",
           moreInfo: {
+            youtubeVideoId: "LVuDFFiGxg0",
             title: "A Newly Built Artistic Villa With An Intimate Setting",
             roomInfo: [
               "15,500 sq ft ",
