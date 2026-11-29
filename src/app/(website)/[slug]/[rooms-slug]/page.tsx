@@ -20,7 +20,7 @@ interface PageProps {
   params: Promise<{ slug: string; "rooms-slug": string }>;
 }
 
-export const dynamicParams = false;
+export const dynamicParams = true;
 
 const findStay = (location: string, stay: string) => {
   const loc = locations.find((l) => l.slug === location);
@@ -111,9 +111,24 @@ export default async function StayPage({ params }: PageProps) {
     ],
   };
 
+  const videoSchema = card.moreInfo?.youtubeVideoId
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        name: `${card.title} Video Tour | Aroha Palms`,
+        description: `Virtual walkthrough tour of ${card.title} in ${slug === "pilerne" ? "Pilerne" : "Mandrem"}, North Goa.`,
+        thumbnailUrl: [
+          `https://img.youtube.com/vi/${card.moreInfo.youtubeVideoId}/maxresdefault.jpg`,
+          `https://img.youtube.com/vi/${card.moreInfo.youtubeVideoId}/hqdefault.jpg`,
+        ],
+        uploadDate: "2026-01-01T08:00:00+05:30",
+        embedUrl: `https://www.youtube.com/embed/${card.moreInfo.youtubeVideoId}`,
+      }
+    : null;
+
   return (
     <>
-      <JsonLd data={lodgingSchema} />
+      <JsonLd data={videoSchema ? [lodgingSchema, videoSchema] : lodgingSchema} />
       <VillaLandingPage
       card={card}
       photos={photos}

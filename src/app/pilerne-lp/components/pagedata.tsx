@@ -138,6 +138,7 @@ export const landingPageData = {
         originalPrice: "₹ 35,000/night",
         startingPrice: "From ₹ 27,000/night",
         moreInfo: {
+          youtubeVideoId: "ffDcwDbE4NE",
           title:
             "Grand Portuguese Walls, Soft Sunlit Calm",
           roomInfo: [
@@ -245,6 +246,7 @@ export const landingPageData = {
         originalPrice: "₹ 48,000",
         startingPrice: "From ₹ 32,000/night",
         moreInfo: {
+          youtubeVideoId: "f28BvsvUg1A",
           title: "A Collector's Sanctuary of Stone and Sky",
           roomInfo: [
             "8,000 sq ft ",
@@ -357,6 +359,7 @@ export const landingPageData = {
         originalPrice: "₹ 80,000",
         startingPrice: "From ₹ 59,000/night",
         moreInfo: {
+          youtubeVideoId: "LVuDFFiGxg0",
           title: "A Newly Built Artistic Villa With An Intimate Setting",
           roomInfo: [
             "15,500 sq ft ",
