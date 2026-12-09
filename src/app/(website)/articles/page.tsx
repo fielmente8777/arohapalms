@@ -70,7 +70,7 @@ export default function ArticlesPage() {
             {blogPostPageData.map((post) => (
               <Link
                 key={post.slug}
-                href={`/articles/${post.slug}`}
+                href={post.urlPath ?? `/articles/${post.slug}`}
                 className="group flex flex-col w-full max-w-[442px] h-[552px] border border-[#D6D6D6] bg-[#F9F9F1] overflow-hidden opacity-100 rotate-0 transition-all duration-300 hover:shadow-md"
                 style={{
                   maxWidth: "442px",
