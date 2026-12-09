@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       description: post.metaData.description,
       keywords: post.metaData.keyWords,
       alternates: {
-        canonical: `https://arohapalms.com/articles/${post.slug}`,
+        canonical: `https://arohapalms.com${post.urlPath ?? `/articles/${post.slug}`}`,
         languages: {
           "en-US": `https://arohapalms.com/articles/${post.slug}`,
         },
@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
         title: post.metaData.title,
         description: post.metaData.description,
         type: "article",
-        url: `https://arohapalms.com/articles/${post.slug}/`,
+        url: `https://arohapalms.com${post.urlPath ?? `/articles/${post.slug}`}/`,
         siteName: "Aroha Palms",
         images: [
           {
@@ -150,7 +150,7 @@ export default async function Page({ params }: Params) {
       <SectionWithContainer>
         <div className="flex justify-between border-t py-6 text-sm italic max_width text-[#000066] border-[#000066]">
           {prev ? (
-            <Link href={`/articles/${prev.slug}`} className="underline">
+            <Link href={prev.urlPath ?? `/articles/${prev.slug}`} className="underline">
               Previous
             </Link>
           ) : (
@@ -158,7 +158,7 @@ export default async function Page({ params }: Params) {
           )}
 
           {next ? (
-            <Link href={`/articles/${next.slug}`} className="underline">
+            <Link href={next.urlPath ?? `/articles/${next.slug}`} className="underline">
               Next
             </Link>
           ) : (

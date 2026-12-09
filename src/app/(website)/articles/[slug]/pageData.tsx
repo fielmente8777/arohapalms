@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { pilerneOctoberPosts } from "./pilerneOctoberPosts";
 import { mandremWellnessPost } from "./mandremWellnessPost";
+import { decemberDiscoveryPosts } from "./decemberDiscoveryPosts";
 export interface MetaData {
   title: string;
   description: string;
@@ -15,12 +16,14 @@ export interface BlogPost {
   publishedAt: string;
   author: string;
   bannerImage: string;
+  urlPath?: string;
   ctaLabel?: string;
   content: string;
 }
 
 
 const blogPostPageData: BlogPost[] = [
+  ...decemberDiscoveryPosts,
   mandremWellnessPost,
   ...pilerneOctoberPosts,
   //   {

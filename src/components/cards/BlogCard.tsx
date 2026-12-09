@@ -3,9 +3,9 @@ import { BlogPost } from "@/app/(website)/articles/[slug]/pageData";
 import Image from "next/image";
 import Link from "next/link";
 
-const BlogCard: React.FC<BlogPost> = ({ title, bannerImage, slug, metaData }) => {
+const BlogCard: React.FC<BlogPost> = ({ title, bannerImage, slug, metaData, urlPath }) => {
   return (
-    <Link href={`/articles/${slug}`} className="flex flex-col gap-4">
+    <Link href={urlPath ?? `/articles/${slug}`} className="flex flex-col gap-4">
       <div className="w-full relative aspect-4/2">
         <Image
           src={bannerImage}

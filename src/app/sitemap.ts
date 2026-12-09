@@ -46,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .map((s) => page(`/${l.slug}/${s}/`, 0.9, "2026-11-25", "weekly")),
   );
 
-  const articles = blogPostPageData.map((p) => page(`/articles/${p.slug}/`, 0.6, "2026-11-10", "monthly"));
+  const articles = blogPostPageData.map((p) => page(`${p.urlPath ?? `/articles/${p.slug}`}/`, 0.6, p.urlPath ? "2026-12-09" : "2026-11-10", "monthly"));
 
   return [...staticPages, ...locations, ...stays, ...articles];
 }
