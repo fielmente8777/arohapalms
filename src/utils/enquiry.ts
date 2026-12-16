@@ -168,25 +168,25 @@ export const saveEnquiry = async (e: EnquiryInput, leadId = newLeadId()): Promis
 
   let saved = false;
   try {
-    const res = await fetch("https://nexon.eazotel.com/eazotel/addcontacts", {
+    const res = await fetch("https://gn.eazotel.com/api/v1/public/leads", {
       method: "POST",
       signal: AbortSignal.timeout(20000),
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        Domain: contact.formDomain,
-        Name: e.name,
+        domain: contact.formDomain,
+        name: e.name,
         email: e.email || "",
-        Contact: e.phone,
-        check_in: e.checkIn || "",
-        check_out: e.checkOut || "",
-        Description: description,
-        created_from: `webform:${source}`,
-        source_url: window.location.href,
-        hId: contact.formHid,
+        phone: e.phone,
+        checkIn: e.checkIn || "",
+        checkOut: e.checkOut || "",
+        message: description,
+        source: `webform:${source}`,
+        sourceUrl: window.location.href,
+        hid: contact.formHid,
       }),
     });
     const data = await res.json().catch(() => ({}));
-    saved = res.ok && data?.Status === true;
+    saved = res.ok && data?.success === true;
   } catch {
     saved = false;
   }
