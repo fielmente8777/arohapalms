@@ -407,7 +407,7 @@ export const useForm = <T extends BaseFormData = BaseFormData>({
               hid: formHid || contact.formHid,
             };
 
-        payload.Description = [`Lead ID: ${leadId.current}`, payload.Description, `Form: ${formData.createdFrom || createdFrom}`, attributionLines()].filter(Boolean).join("\n");
+        payload.message = [`Lead ID: ${leadId.current}`, payload.message, `Form: ${formData.createdFrom || createdFrom}`, attributionLines()].filter(Boolean).join("\n");
 
         const { data } = await axios.post<{
           success: boolean;
@@ -417,7 +417,7 @@ export const useForm = <T extends BaseFormData = BaseFormData>({
           timeout: 20000,
         });
 
-        if (data?.Status === true) {
+        if (data?.success === true) {
           rememberEnquiry(true, {
             name: formData.name,
             phone: formData.countryCode + formData.phone,
